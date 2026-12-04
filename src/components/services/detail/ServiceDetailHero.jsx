@@ -22,13 +22,12 @@ export default function ServiceDetailHero({ service }) {
   const isCST =
     service?.slug === "construction-surveillance-technicians";
 
-
   const isTransportationIndustry =
     pathname.startsWith("/industries/transportation") ||
-    service?.slug === "transportation-security";
+    service?.slug === "transportation-security" ||
+    service?.slug === "transportation";
 
-  const isCyberSecurity =
-    service?.slug === "cyber-security";
+  const isCyberSecurity = service?.slug === "cyber-security";
 
   const isDataCentersIndustry =
     pathname.startsWith("/industries/data-centers") ||
@@ -36,10 +35,11 @@ export default function ServiceDetailHero({ service }) {
 
   const isAirportSecurity =
     pathname.startsWith("/services/airport-security") ||
-    service?.slug === "airport-security";
+    pathname.startsWith("/industries/airports") ||
+    service?.slug === "airport-security" ||
+    service?.slug === "airports";
 
-  const isDataCenterSecurity =
-    service?.slug === "data-center-security"
+  const isDataCenterSecurity = service?.slug === "data-center-security";
 
   const isVideoRoute =
     isCST ||
@@ -47,8 +47,8 @@ export default function ServiceDetailHero({ service }) {
     isCyberSecurity ||
     isDataCentersIndustry ||
     isAirportSecurity ||
-    isDataCenterSecurity
-  Boolean(service?.heroVideo);
+    isDataCenterSecurity ||
+    Boolean(service?.heroVideo);
 
   // Select the video for the matching route.
   const videoSource = isCST
@@ -60,7 +60,7 @@ export default function ServiceDetailHero({ service }) {
         : isDataCentersIndustry
           ? service?.heroVideo || "/videos/data-center-security.mp4"
           : isAirportSecurity
-            ? service?.heroVideo || "/videos/Airport-Security-Services.mp4"
+            ? service?.heroVideo || "/videos/airport-security.mp4"
             : isDataCenterSecurity
               ? service?.heroVideo || "/videos/data-center-security.mp4"
               : service?.heroVideo || null;
