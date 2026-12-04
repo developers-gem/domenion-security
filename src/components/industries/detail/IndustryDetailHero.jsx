@@ -26,6 +26,10 @@ export default function IndustryDetailHero({ industry }) {
     location.pathname.replace(/\/$/, "") === "/industries/airports" ||
     industry?.slug === "airports";
 
+  const isLowVoltage =
+    location.pathname.replace(/\/$/, "") === "/industries/low-voltage-services" ||
+    industry?.slug === "low-voltage-services";
+
   const videoSource =
     industry?.heroVideo ||
     (isTransportation
@@ -34,7 +38,9 @@ export default function IndustryDetailHero({ industry }) {
         ? "/videos/data-center-security.mp4"
         : isAirports
           ? "/videos/Airport-Security-Services.mp4"
-          : null);
+          : isLowVoltage
+            ? "/videos/Low_Voltage.mp4"
+            : null);
 
   const hasVideo = Boolean(videoSource);
 

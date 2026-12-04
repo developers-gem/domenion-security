@@ -1076,4 +1076,97 @@ export const industries = [
     ],
   },
 
+
+  /* =====================================================
+     12. LOW VOLTAGE SERVICE
+  ===================================================== */
+
+  {
+    slug: "low-voltage-services",
+
+    badge: "LOW VOLTAGE SERVICES",
+
+    title: "Low Voltage Services",
+
+    shortDescription:
+      "End-to-end low-voltage security solutions including CCTV surveillance, biometric access control, fire alarm systems, perimeter protection, and structured cabling.",
+
+    heroVideo: "/videos/Low_Voltage.mp4",
+
+    heroImage: "/images/data-center-security.jpg",
+
+    overviewImage: "/images/industries/commercial/hero.jpg",
+
+    benefitsImage: "/images/industries/data-centers/overview.jpg",
+
+    overviewTitle:
+      "Integrated Low-Voltage Security & Electronic Infrastructure",
+
+    overviewDescription:
+      "Our Low Voltage Service delivers end-to-end design, installation, integration, and maintenance of electronic security and ELV infrastructure—combining IP and AI-enabled CCTV surveillance, biometric and card-based access control, visitor entry management, fire detection systems, perimeter security, and optical fiber networking for commercial, industrial, institutional, and residential facilities.",
+
+    highlights: [
+      "HD & AI-Enabled CCTV Surveillance Systems",
+      "Biometric & Proximity Access Control",
+      "Conventional & Addressable Fire Alarm Systems",
+      "Visitor & Automated Entry Management",
+      "Perimeter Intrusion & Electric Fencing",
+      "Structured Low-Voltage & Fiber Optic Cabling",
+    ],
+
+    featuresTitle:
+      "Comprehensive Low-Voltage Security Capabilities",
+
+    featuresDescription:
+      "Our low-voltage programs unite surveillance, access management, life-safety alarms, and resilient network cabling into one dependable protection architecture.",
+
+    features: [
+      {
+        icon: Camera,
+        title: "CCTV & Video Surveillance",
+        text: "High-definition IP and AI-enabled surveillance cameras, PoE switching, and NVR/DVR recording systems for continuous real-time facility monitoring.",
+      },
+      {
+        icon: LockKeyhole,
+        title: "Access Control & Biometrics",
+        text: "Biometric fingerprint scanners, proximity card readers, and smart credential systems for secure zone restriction and attendance tracking.",
+      },
+      {
+        icon: Siren,
+        title: "Fire Alarm & Life Safety",
+        text: "Conventional and addressable fire detection panels, smoke and heat sensors, and automated emergency alerts built for regulatory compliance.",
+      },
+      {
+        icon: Users,
+        title: "Entry & Barrier Management",
+        text: "Turnstiles, boom and flap barriers, and digital visitor registration workflows that streamline and secure pedestrian and vehicle access.",
+      },
+      {
+        icon: ShieldCheck,
+        title: "Perimeter Security Systems",
+        text: "Electric and solar perimeter fencing, intrusion detection sensors, and emergency alarm triggers protecting facility boundaries around the clock.",
+      },
+      {
+        icon: Radio,
+        title: "Low-Voltage & OFC Networking",
+        text: "Structured low-voltage and optical fiber cable (OFC) infrastructure, public address (PA) systems, and audio/video intercom connectivity.",
+      },
+    ],
+
+    benefitsTitle:
+      "Reliable Electronic Security Built Around Your Infrastructure",
+
+    benefitsDescription:
+      "From initial system engineering and structured cabling to ongoing preventative maintenance, our low-voltage solutions provide unified visibility and scalable protection.",
+
+    benefits: [
+      "Unified surveillance, access control, and alarm monitoring",
+      "Scalable low-voltage and fiber-optic network backbone",
+      "Rapid threat detection and emergency escalation",
+      "Controlled pedestrian, vehicle, and visitor entry",
+      "Reduced blind spots across indoor and perimeter zones",
+      "Code-compliant fire detection and life-safety integration",
+    ],
+  },
+
 ];

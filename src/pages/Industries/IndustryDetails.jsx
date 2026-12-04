@@ -14,7 +14,7 @@ import IndustryDetailCTA from "../../components/industries/detail/IndustryDetail
 
 /**
  * Domenion Security Individual Industry Detail Page System.
- * Renders the 10-part environmental-focused enterprise layout for any of the 11 protected sectors.
+ * Renders the 10-part environmental-focused enterprise layout for any of the 12 protected sectors.
  */
 function IndustryDetails() {
   const { slug } = useParams();

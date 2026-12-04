@@ -12,6 +12,7 @@ import {
   ShoppingBag,
   Home as HomeIcon,
   Cpu,
+  Radio,
   ArrowRight,
   ChevronLeft,
   ChevronRight,
@@ -35,6 +36,7 @@ const INDUSTRY_ICONS = {
   transportation: Truck,
   construction: HardHat,
   residential: HomeIcon,
+  "low-voltage-service": Radio,
 };
 
 export default function IndustriesSection() {

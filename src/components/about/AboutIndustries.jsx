@@ -9,6 +9,7 @@ import {
   Plane,
   HardHat,
   Home as HomeIcon,
+  Radio,
   ArrowRight,
 } from "lucide-react";
 import Reveal from "../common/Reveal";
@@ -25,6 +26,7 @@ const INDUSTRY_ICONS = {
   transportation: Truck,
   construction: HardHat,
   residential: HomeIcon,
+  "low-voltage-service": Radio,
 };
 
 export default function AboutIndustries() {

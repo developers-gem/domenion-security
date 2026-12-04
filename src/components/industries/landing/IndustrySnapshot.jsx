@@ -43,7 +43,7 @@ export default function IndustrySnapshot() {
             <Reveal direction="left" delay={0.2}>
               <div className="bg-domenion-blue text-white rounded-2xl p-8 border border-domenion-gold/30 shadow-xl flex flex-col items-center text-center">
                 <span className="text-domenion-gold font-heading text-5xl font-extrabold mb-1">
-                  11+
+                  12+
                 </span>
                 <span className="text-white font-heading text-sm font-extrabold tracking-widest uppercase mb-2">
                   PROTECTED SECTORS
